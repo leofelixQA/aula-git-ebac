@@ -2,10 +2,10 @@ Dados do aluno
 
 -Primeiro Nome: Leonardo
 -Profissão:Vigilante
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Cidade:Braganca Paulista
+-O que faz nas horas vaga: Estudo sobre QA
+-Feedback sobre o curso Qualidade de Software:Estou gostando muito e apostando meu futuro nesse curso.
+-Feedback sobre a plataforma de estudo da EBAC: Muito intuitivo e facil de navegar pelos menus.
 
 Obrigado!!!
 
